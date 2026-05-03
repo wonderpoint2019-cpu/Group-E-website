@@ -1,0 +1,134 @@
+
+<!doctype html>
+<html>
+    <head>
+        <title>Planning page</title>
+        <style>
+            .nav-bar{
+                font-size: 20px;
+                font-family: 'Times New Roman', Times, serif;
+                padding: 25px;
+                border-color: linear-gradient(to right, #667eea, #764ba2);
+                border-bottom: #f5f5f5;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                text-decoration: none;
+                color: white;
+                background: linear-gradient(to right, #667eea, #764ba2);
+                margin: 20px;
+                }
+            body {
+                margin: 0;
+                font-family: Arial, sans-serif;
+                width: 100%;
+                background: linear-gradient(to right, #74ebd5, #ACB6E5);
+                color: #333;
+                text-align: center;
+                min-height: 100vh;
+                line-height: 1.4;
+            }
+             h1{
+                color: #333;
+                padding: 15px;
+                margin: 0;    
+                text-align: center;
+            }   
+             h2{
+                color: #333;
+                margin: 10px;
+                padding: 10px;
+            } 
+             p{
+               color: #333;
+               margin: 15px;
+            }
+            a {
+                    text-decoration: none;
+                    color: inherit;
+            }
+            a:hover {
+                color: #f1f4f5;
+            }
+            nav a:hover {
+                color: #ff6f61;
+            }
+            .logo {
+                font-size: 26px;
+                font-weight: bold;
+            }
+            .planner-wrapper {
+                max-width: 500px;
+                margin: 40px auto;
+                padding: 20px;
+                background: #fff;
+                border-radius: 15px;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.1);}
+            .task-row {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            gap: 10px; }
+            .st-check {
+                width: 25px;
+                height: 25px;
+                cursor: pointer;}
+            .task-input {
+                flex-grow: 1;
+                padding: 10px;
+                border: 2px solid #eee;
+                border-radius: 8px;
+                font-size: 16px;
+                transition: 0.3s;}
+            .st-check:checked + .task-input {
+                text-decoration: line-through;
+                background-color: #f0fdf4;
+                border-color: #27ae60;
+                color: #888;}
+        </style>
+    </head>
+    <body>
+        <nav class="nav-bar">
+                    <div id="link1">
+                        <a href="main.html" class="logo">🕮 Smart Study Planner</a>
+                    </div>
+                    <div id="link2">
+                        <a href="planner.html">Planner</a>
+                    </div>
+                    <div id="link3">
+                        <a href="Time table.html">Time Table</Table></a>
+                    </div>
+                    <div id="link4">
+                        <a href="about.html">About</a>
+                    </div>
+            </nav>   
+        <h1>Plan Your Taks</h1>
+        <section id="planner" class="planner-section">
+    <div class="container planner-wrapper">
+        <h2 class="section-title">Daily Study Planner</h2>
+        <p>Note : Type your tasks below and check them off when done!</p>
+    <br>
+        <div class="task-list-css">
+            <div class="task-row">
+                <input type="checkbox" class="st-check">
+                <input type="text" placeholder="Enter Task 1..." class="task-input">
+            </div>
+            <div class="task-row">
+                <input type="checkbox" class="st-check">
+                <input type="text" placeholder="Enter Task 2..." class="task-input">
+            </div>
+            <div class="task-row">
+                <input type="checkbox" class="st-check">
+                <input type="text" placeholder="Enter Task 3..." class="task-input">
+            </div>
+            <div class="task-row">
+                <input type="checkbox" class="st-check">
+                <input type="text" placeholder="Enter Task 4..." class="task-input">
+            </div>
+            <div class="task-row">
+                <input type="checkbox" class="st-check">
+                <input type="text" placeholder="Enter Task 5..." class="task-input">
+            </div>
+        </div>
+</body>
+</html>
